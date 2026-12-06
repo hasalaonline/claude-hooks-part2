@@ -1,0 +1,14 @@
+{
+  "name": "claude-hooks-part2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Five more practical Claude Code hooks: session brief, prompt secret scan, auto-approve safe commands, typecheck feedback, compaction guard.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "license": "MIT"
+}
